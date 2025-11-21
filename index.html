@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD System</title>
+    <!-- style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- script -->
+     <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CRUDS</h1>
+            <p>PROJECT MANAGEMENT SYSTEM</p>
+        </div>
+
+        <div class="inputs">
+            <input placeholder="title" type="text" id="title">
+
+            <div class="row">
+                <input placeholder="price" type="number" id="price">
+                <input placeholder="taxes" type="number" id="taxes">
+                <input placeholder="ads" type="number" id="ads">
+                <input placeholder="discount" type="number" id="discount">
+                <small id="total"></small>
+            </div>
+
+            <input placeholder="count" type="number" id="count">
+            <input placeholder="category" type="text" id="category">
+
+            <button id="create">Create</button>
+        </div>
+
+        <div class="outputs">
+            <input placeholder="Search" type="text" id="search">
+            <div class="searchBlock">
+                <button id="searcTitle">Search By Title</button>
+                <button id="searcCategory">Search By Category</button>
+            </div>
+            <table>
+                <tr>
+                     <th>ID</th>
+                    <th>Title</th>
+                    <th>Price</th>
+                    <th>Taxes</th>
+                    <th>ADS</th>
+                    <th>Discount</th>
+                    <th>Total</th>
+                    <th>Category</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </tr>
+                <tbody id="productsBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

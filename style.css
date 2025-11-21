@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #222;
+    color: #fff;
+    font-family: system-ui;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.header{
+    margin: 1rem;
+    text-align: center;
+}
+
+.header p{
+    margin: 5px 0;
+}
+
+ input{
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: #111;
+    color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+}
+
+ input:hover{
+    cursor: pointer;
+}
+
+ input:focus{
+    background-color: #000;
+    transform: scale(1.1);
+}
+
+.row{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.row input{
+    flex: 1;
+}
+
+#total{
+    background: #a00d02;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#total::before{
+    content: "Total: ";
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background: #390079;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.5;
+}
+
+button:hover{
+    background: #51009c;
+    letter-spacing: 1px;
+}
+
+.outputs{
+    margin-top: 20px;
+}
+
+.searchBlock{
+    display: flex;
+    justify-content: space-between;
+}
+
+.searchBlock button{
+    width: 45%;
+}
+
+.outputs{
+    width: 100%;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px;
+}
+
+table th{
+    text-transform: uppercase;
+}
+
+td, th{
+    padding: 5px;
+}
